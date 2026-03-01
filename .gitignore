@@ -1,0 +1,42 @@
+# Dane aplikacji
+db/
+recordings/
+
+# Testy
+tests/
+
+# Środowisko Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.env/
+*.egg-info/
+dist/
+build/
+
+# Sekrety
+.env
+*.key
+
+# Bazy danych
+*.db
+*.sqlite
+*.sqlite3
+
+# Logi
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
