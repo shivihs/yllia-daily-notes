@@ -98,7 +98,7 @@ W panelu bocznym, w sekcji **🎤 Whisper**:
 | Typ obliczeń | `float16` dla CUDA (szybki), `int8` dla CPU (oszczędny). |
 | VAD Filter | Filtr aktywności głosowej — odcina ciszę. |
 
-Pierwszy model jest pobierany automatycznie przy pierwszej transkrypcji (~1-3 GB w zależności od rozmiaru).
+Pierwszy model jest pobierany automatycznie przy pierwszej transkrypcji. Domyślny model to `large-v3` (~3 GB). Rozmiar zależy od wybranego modelu (tiny ~75 MB, base ~145 MB, small ~465 MB, medium ~1,5 GB, large-v3 ~3 GB).
 
 ### LM Studio (generowanie opracowań)
 
